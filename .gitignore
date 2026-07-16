@@ -1,0 +1,17 @@
+# /code/zk_libcod — submodule, tracked separately
+# Build artifacts
+results/
+*.o
+*.so
+*.dll
+*.exe
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
