@@ -1,6 +1,7 @@
 # /code/zk_libcod — submodule, tracked separately
 # Build artifacts
-results/
+results/*
+!results/.gitkeep
 *.o
 *.so
 *.dll
